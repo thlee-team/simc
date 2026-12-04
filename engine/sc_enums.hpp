@@ -887,6 +887,7 @@ enum set_bonus_type_e
   MID1,
   MID2,
   MID_BOZ,
+  MID3,
   SET_BONUS_MAX
 };
 
